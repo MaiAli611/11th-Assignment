@@ -1,0 +1,47 @@
+/* & Global-styles */
+a{
+  color: white;
+  position: relative;
+  text-decoration: none;
+}
+a::after{
+  content: "";
+  width: 70px;
+  height: 1px;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+background-color: white;
+opacity: 0;
+transition: opacity 500ms;
+}
+a:hover::after{
+opacity: 1;
+}
+h1{
+   color: #17A2B8;
+}
+/* & log in */
+section{
+  background-color: rgb(36, 53, 63);
+}
+input,button {
+  background-color: rgb(36, 53, 63);
+height: 40px;
+}
+button{
+   color: #17A2B8;
+   border: 1px #17A2B8 solid;
+   transition:  all 500ms  ;
+}
+button:hover{
+  background-color:  #17A2B8;
+  color: white;
+}
+p{
+    color: white;
+}
+
+
+

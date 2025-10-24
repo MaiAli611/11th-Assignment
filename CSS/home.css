@@ -1,0 +1,23 @@
+
+h1{
+   color: white;
+}
+section{
+  background-color: rgb(36, 53, 63);
+}
+
+p{
+    color: white;
+}
+button{
+    border: yellow solid 1px;
+    background-color: rgb(36, 53, 63);
+    transition: all 500ms;
+    color: white;
+}
+button:hover{
+    background-color: yellow;
+}
+p{
+    color: #17A2B8;
+}
